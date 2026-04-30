@@ -45,23 +45,6 @@ Main areas of interest:
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gioelezara&show_icons=true&theme=github_dark&hide_border=true&cache_seconds=1800" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gioelezara&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800" height="170"/>
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gioelezara&theme=github-dark&hide_border=true"/>
-</p>
 
 ---
 
