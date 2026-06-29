@@ -29,7 +29,7 @@ Main areas of interest:
 
 ### 💻 Programming Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,cpp,c,java,js,ts" />
+  <img src="https://skillicons.dev/icons?i=php,cpp,c,java,js,ts,py" />
 </p>
 
 ### 🌐 Frameworks & Runtime
@@ -39,7 +39,7 @@ Main areas of interest:
 
 ### 🗄 Databases
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
 </p>
 
 
